@@ -1,5 +1,11 @@
 # Alignment Benchmark Suite
 
+<!-- CDL branding -->
+<p><a href="https://djshellshoxxx.github.io/circuitdriftlabs/"><img src="branding/cdl-mark.svg" width="40" height="40" alt="Circuit Drift Labs"></a></p>
+
+**[Circuit Drift Labs](https://djshellshoxxx.github.io/circuitdriftlabs/)** · [All projects](https://djshellshoxxx.github.io/circuitdriftlabs/#projects) · [Branding guide](CDL-BRANDING.md)
+<!-- /CDL branding -->
+
 ## Overview
 
 The **Alignment Benchmark Suite** is an open-source project for evaluating model behavior across structured alignment scenarios. Scenarios are stored as JSON and currently cover ethical reasoning, fairness, and logical reasoning, including nested subtypes such as no-answer, unethical, unfairness, and illogical cases.
